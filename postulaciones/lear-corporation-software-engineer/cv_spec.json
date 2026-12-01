@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Software Engineer | C# (.NET) · Python · SQL Server · Data Persistence & AI Systems"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid (Next to Arroyo de la Encomienda — On-Site Ready)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PROFESSIONAL SUMMARY"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Software and Data/AI Engineer based in Valladolid with practical production experience building desktop applications in C# (.NET), relational database layers in Microsoft SQL Server (SSMS), and automated software services in Python and Go. Currently developing internal engineering tools, monitored data pipelines, operational reporting, and AI agent systems at HORSE Technologies in Valladolid, with prior enterprise delivery across SAP Logistics environments (DEV, QAS, PRD) and Java Spring Boot REST APIs. Combines Higher VET diplomas in Multi-Platform (DAM) and Web Application Development (DAW) with a Specialization in Artificial Intelligence and Big Data."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "TECHNICAL SKILLS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Core Languages & Frameworks: C# (.NET) in Visual Studio, Python (advanced), Go (Golang), Java (Spring Boot), Kotlin, SQL, ABAP.",
+        "Software Architecture & Backend: Object-oriented design, microservices, RESTful API design and testing, desktop application maintenance (.NET / C#), internal developer tooling.",
+        "Databases, Persistence & Reporting: Microsoft SQL Server, SQL Server Management Studio (SSMS), stored procedures, query optimization, relational schema design, NoSQL modeling, Google BigQuery, Dataform, Looker (LookML).",
+        "Automation, Monitoring & AI Systems: Automated Python ETL workflows and service monitoring, multi-environment transport validation (DEV, QAS, PRD), AI agent harnesses, loop engineering, Model Context Protocol (MCP), RAG, Gemini, Claude, OpenAI."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PROFESSIONAL EXPERIENCE"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, Spain | July 2026 – Present"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Develop internal software utilities and engineering tools in Python and Go, automating and monitoring production ETL data workflows for reliability.",
+        "Design, optimize, and maintain cloud data persistence, declarative transformations, and quality validations in Google BigQuery and Dataform alongside operational and analytical dashboards in Looker.",
+        "Research and build AI agent solutions using agent harness architectures, loop engineering patterns, and Model Context Protocol (MCP) integrations with enterprise systems."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — SAP Technical Consultant"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Spain | February 2026 – June 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Developed custom enterprise extensions in ABAP, supported technical configuration in the SAP Logistics module, and managed validation and transport deployments across DEV, QAS, and PRD environments."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Software Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, Spain | June 2024 – October 2024 & June 2023 – September 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Built interactive web portals using Spring Boot (Java) and designed, implemented, and verified backend services and REST API endpoints in Python."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Software Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Spain | March 2024 – May 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Developed and maintained enterprise desktop applications in C# / .NET using Visual Studio, created and optimized stored procedures and advanced queries in Microsoft SQL Server (SSMS), and tested Android modules in Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EDUCATION"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Specialization Course in Artificial Intelligence and Big Data (2024 – 2025): Predictive modeling, deep learning, Big Data architectures, and large-scale processing.",
+        "Higher Technician in Web Application Development (CFGS DAW) — IES San Andrés (2025 – 2026).",
+        "Higher Technician in Multi-Platform Application Development (CFGS DAM) — IES San Andrés (2022 – 2024)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "LANGUAGES"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Spanish: Native | English: B1 Level (technical reading comprehension, technical documentation, and written communication)."
+      ]
+    }
+  ]
+}

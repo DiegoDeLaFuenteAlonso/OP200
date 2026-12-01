@@ -184,11 +184,7 @@ def to_dashboard_offer(offer: dict, existing_html_offer: dict | None = None) -> 
     if match_val is None:
         match_val = existing_html_offer.get("match", 90) if existing_html_offer else 90
 
-    macro_cat = (
-        existing_html_offer.get("macro_cat")
-        if existing_html_offer and existing_html_offer.get("macro_cat")
-        else infer_macro_cat(offer)
-    )
+    macro_cat = offer.get("macro_cat") or infer_macro_cat(offer)
     es_cyl = infer_es_cyl(offer)
     es_valladolid = infer_es_valladolid(offer)
     es_leon = infer_es_leon(offer)
@@ -482,6 +478,25 @@ def main() -> int:
         print(f"[HTML]    Ofertas embebidas: {len(html_offers)}")
         print(f"[POSTUL]  Carpetas en postulaciones/: {len(post_dirs)}")
         errors = 0
+        seen_tracker_ids: set[str] = set()
+        dup_tracker_ids: list[str] = []
+        for o in tracker["ofertas"]:
+            oid = o["id"]
+            if oid in seen_tracker_ids:
+                dup_tracker_ids.append(oid)
+            seen_tracker_ids.add(oid)
+        if dup_tracker_ids:
+            print(f"  ! IDs duplicados en tracker.json: {sorted(set(dup_tracker_ids))}")
+            errors += 1
+        if len(html_offers) != len(h_ids):
+            print(f"  ! IDs duplicados en dashboard_ofertas.html ({len(html_offers)} entradas, {len(h_ids)} únicos).")
+            errors += 1
+        if tracker.get("total_activas_verificadas") != len(active_tracker):
+            print(
+                f"  ! total_activas_verificadas={tracker.get('total_activas_verificadas')} "
+                f"!= activas reales ({len(active_tracker)}) en tracker.json (ejecuta --sync)."
+            )
+            errors += 1
         if t_ids - h_ids:
             print(f"  ! Activas en tracker pero ausentes en HTML: {sorted(t_ids - h_ids)}")
             errors += 1
@@ -498,7 +513,7 @@ def main() -> int:
             if not ho:
                 continue
             expected = to_dashboard_offer(o, ho)
-            for k in ("decision", "seccion", "es_beca", "es_nueva", "es_cyl", "es_valladolid", "es_leon", "es_madrid", "mod_tag", "match", "exp_min"):
+            for k in expected:
                 if ho.get(k) != expected.get(k):
                     field_drifts.append(f"{o['id']}.{k}: html={ho.get(k)!r} != expected={expected.get(k)!r}")
         if field_drifts:

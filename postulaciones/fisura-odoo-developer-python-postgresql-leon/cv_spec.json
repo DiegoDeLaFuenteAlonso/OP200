@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Desarrollador Python, APIs & ERP | Python · SQL Relacional · Integraciones · DAW / DAM (León)"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "León / Valladolid (Castilla y León · Presencial / Híbrido)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software con doble titulación oficial en Desarrollo de Aplicaciones Web (DAW) y Multiplataforma (DAM) en León, más Especialización en IA y Big Data. Experiencia profesional en Python, diseño e integración de APIs REST entre sistemas, bases de datos SQL relacionales y desarrollo/parametrización sobre ERP empresarial (módulo de Logística en SAP ABAP y entregas DEV/QAS/PRD). Perfil resolutivo y transversal, orientado a trasladar de forma rápida su base en Python, SQL y desarrollo web (JavaScript, HTML, CSS) a entornos Odoo y PostgreSQL."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS CLAVE"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Python, APIs e Integraciones entre Sistemas: Automatización de procesos, flujos ETL y herramientas internas en Python (y Go); diseño, implementación y aseguramiento de servicios backend y endpoints de APIs REST en Python e integraciones corporativas mediante APIs y protocolo MCP.",
+        "Entorno ERP, Logística y Ciclo de Entregas: Experiencia en consultoría técnica ERP (SAP ABAP en FDS / DXC Technology), desarrollo de extensiones a medida, soporte funcional al módulo de Logística y validación y despliegue controlado de órdenes de transporte entre entornos (DEV, QAS, PRD).",
+        "Bases de Datos Relacionales y SQL Avanzado: Diseño relacional, optimización de consultas y procedimientos almacenados en Microsoft SQL Server (SSMS), además de modelado declarativo, SQL avanzado y pruebas de calidad de datos en Google BigQuery y Dataform (transferible a PostgreSQL).",
+        "Desarrollo Web Full-Stack (DAW / DAM): Construcción de portales y aplicaciones web con Java (Spring Boot), C# (.NET), JavaScript, HTML, CSS y estructuras de vistas e intercambio de datos (XML/JSON), con control de versiones Git."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Software & AI Developer / Data Analyst"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Automatización y monitorización de flujos de datos ETL mediante scripts y servicios en Python, junto al desarrollo de utilidades y herramientas de software interno en Python y Go.",
+        "Conexión e integración de sistemas internos y agentes de IA (architecturas agent harness y loop engineering) mediante APIs y el estándar Model Context Protocol (MCP).",
+        "Modelado, consulta y validación de calidad de datos con SQL avanzado en Google BigQuery y Dataform, y publicación de cuadros de mando operativos y analíticos en Looker."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones ERP en ABAP, parametrización y soporte técnico en procesos del módulo de Logística y gestión de órdenes de transporte entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de plataformas y portales web interactivos con Spring Boot (Java) y diseño, implementación y aseguramiento de servicios backend y endpoints de APIs REST en Python."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Mantenimiento y desarrollo de aplicaciones empresariales de escritorio en .NET / C# (Visual Studio), optimización de procedimientos y consultas en SQL Server (SSMS) y pruebas móviles en Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés, León (2025 – 2026).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés, León (2022 – 2024).",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — lectura técnica de documentación, APIs y comunicación escrita)."
+      ]
+    }
+  ]
+}
