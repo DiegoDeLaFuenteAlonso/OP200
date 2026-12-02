@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Analista de Datos, Calidad e IA Aplicada | Orquestación de Agentes IA · Validación y Automatización"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid / Disponibilidad León  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Especialista en análisis de datos, validación de calidad y automatización operativa con Inteligencia Artificial y sistemas agénticos. Experiencia práctica en HORSE Technologies supervisando flujos analíticos en Looker, Google BigQuery y Dataform, automatizando procesos y diseñando soluciones con agentes de IA (ChatGPT/OpenAI, Gemini y Claude) mediante arquitecturas agent harness, loop engineering y protocolo MCP para garantizar supervisión, trazabilidad y control humano. Especialización en Inteligencia Artificial y Big Data y doble titulación superior en el IES San Andrés (León)."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS CLAVE EN IA APLICADA, DATOS Y CALIDAD"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "IA Aplicada y Orquestación de Agentes: Uso avanzado de LLMs (OpenAI/ChatGPT, Gemini, Claude) para resolver tareas y optimizar flujos; definición de reglas de ejecución, verificación de salidas y puntos de intervención humana mediante agent harnesses, loop engineering y Model Context Protocol (MCP).",
+        "Supervisión, Validación y Criterios de Calidad: Revisión de coherencia en modelos analíticos, detección de inconsistencias, pruebas de calidad y dependencias en Dataform y Google BigQuery, y seguimiento de indicadores de negocio en Looker.",
+        "Automatización y Mejora de Procesos: Identificación de tareas repetitivas, automatización y monitorización de flujos de datos en Python, y validación ordenada de cambios entre entornos corporativos (DEV, QAS, PRD).",
+        "Base Técnica y Analítica: Conocimientos de modelos predictivos y Deep Learning (Especialización en IA y Big Data), bases de datos relacionales (SQL Server / SSMS, BigQuery), APIs REST, Python, Go, Java (Spring Boot), .NET/C# y SAP ABAP."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño y desarrollo de flujos con agentes de Inteligencia Artificial implementando agent harnesses y loop engineering para concretar tareas, validar resultados y asegurar el control del flujo de ejecución.",
+        "Integración de modelos y agentes de IA (Claude, Gemini, OpenAI) con sistemas internos de la compañía mediante el estándar Model Context Protocol (MCP) y APIs.",
+        "Modelado, consulta y validación de calidad de datos en Google BigQuery y Dataform (dependencias y pruebas automatizadas), junto al diseño de cuadros de mando operativos y analíticos en Looker.",
+        "Automatización y monitorización de procesos ETL repetitivos en Python y creación de utilidades internas en Python y Go."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Gestión, validación y despliegue controlado de órdenes de transporte entre entornos (DEV, QAS, PRD), junto al desarrollo de extensiones en ABAP y soporte técnico en el módulo de Logística."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de servicios backend y endpoints de APIs REST en Python junto al desarrollo de aplicaciones y portales web con Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Optimización y creación de consultas y procedimientos en SQL Server (SSMS), desarrollo y mantenimiento de aplicaciones empresariales en .NET / C# y pruebas de módulos móviles Android en Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — lectura técnica de documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}
