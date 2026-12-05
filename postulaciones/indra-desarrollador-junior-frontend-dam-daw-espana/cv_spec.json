@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Desarrollador Junior Web & Full-Stack (CFGS DAW & DAM) | JavaScript · TypeScript · HTML & CSS · Spring Boot · APIs REST"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid / León / Disponibilidad Híbrida Madrid, España  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software recién titulado en Desarrollo de Aplicaciones Web (CFGS DAW, 2026) y Desarrollo de Aplicaciones Multiplataforma (CFGS DAM, 2024), con Curso de Especialización en Inteligencia Artificial y Big Data. Base sólida orientada al desarrollo web y Front-end (HTML, CSS, JavaScript y TypeScript) respaldada por experiencia profesional real construyendo portales y aplicaciones web interactivas con Spring Boot (Java), servicios e integraciones mediante APIs REST en Python, interfaces móviles en Android (Kotlin) y herramientas internas en HORSE Technologies. Acostumbrado a trabajar en equipo bajo estándares de calidad y despliegue controlado entre entornos (DEV, QAS, PRD)."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo Web, Front-End e Interfaces (CFGS DAW y DAM): Conocimientos orientados al desarrollo front-end con HTML, CSS, JavaScript y TypeScript (formación superior DAW 2025–2026), construcción de aplicaciones web interactivas, desarrollo de módulos móviles en Android (Kotlin), interfaces de escritorio en C# (.NET) y cuadros de mando interactivos en Looker (LookML).",
+        "Integración Cliente-Servidor, APIs REST y Backend: Diseño, implementación y consumo de endpoints y APIs RESTful en Python, desarrollo de plataformas y portales web con Java (Spring Boot) y creación de utilidades y microservicios de software interno en Go (Golang) y Python.",
+        "Bases de Datos, Calidad y Entornos Corporativos: Consultas avanzadas y optimización en Microsoft SQL Server (SSMS) y Google BigQuery, modelado declarativo con validación de calidad en Dataform y gestión estructurada de entregas y órdenes de transporte entre entornos (DEV, QAS, PRD).",
+        "Innovación e Inteligencia Artificial Aplicada al Software: Integración de modelos de lenguaje (Gemini, Claude, OpenAI), arquitecturas RAG y desarrollo de agentes de IA (agent harnesses, loop engineering) conectados con sistemas empresariales mediante Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA LABORAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de utilidades y herramientas de software interno en Python y Go orientadas a optimizar flujos operativos y analíticos de equipos técnicos.",
+        "Diseño, mantenimiento y publicación de cuadros de mando interactivos y modelos analíticos en Looker (LookML) conectados a Google BigQuery y Dataform.",
+        "Automatización de pipelines de datos ETL en Python e integración de soluciones de agentes de Inteligencia Artificial con sistemas internos mediante Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones en ABAP para el módulo de Logística, gestionando la validación funcional y el despliegue controlado de órdenes de transporte entre entornos corporativos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo y mantenimiento de plataformas, portales y aplicaciones web interactivas utilizando el framework Spring Boot (Java) orientadas al servicio público.",
+        "Diseño, implementación y aseguramiento de servicios web backend y endpoints de APIs REST en Python para la integración de funcionalidades de gestión."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo y pruebas de módulos de aplicación móvil en Android con Kotlin, mantenimiento de aplicaciones empresariales en .NET / C# (Visual Studio) y optimización de consultas y procedimientos en SQL Server (SSMS)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EDUCACIÓN Y FORMACIÓN"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Web (CFGS DAW) — IES San Andrés (2025 – 2026).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (CFGS DAM) — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — capacidad técnica de lectura de documentación, especificaciones y comunicación escrita)."
+      ]
+    }
+  ]
+}

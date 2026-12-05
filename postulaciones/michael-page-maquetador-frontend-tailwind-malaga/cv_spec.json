@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Desarrollador Web & Software | Portales Interactivos, Interfaces y Sistemas Escalables"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid, España (Disponibilidad traslado a Málaga o Híbrido / Remoto) | (+34) 626 68 71 79 | diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) y Multiplataforma (DAM) con experiencia profesional en portales web interactivos, aplicaciones empresariales y plataformas digitales orientadas a producto. Combino base sólida de desarrollo frontend y backend con rigor en pruebas, calidad visual/funcional entre entornos y rápida adopción de nuevas herramientas, aportando fiabilidad desde el primer día en equipos digitales."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño y publicación de cuadros de mando y modelos analíticos claros y usables en Looker (LookML) orientados a toma de decisiones de negocio.",
+        "Modelado declarativo, gestión de dependencias y pruebas automáticas de calidad en Google BigQuery y Dataform para asegurar consistencia en producción.",
+        "Desarrollo de herramientas de software interno en Python y Go, flujos ETL e integración de flujos con modelos de IA (Gemini, Claude, OpenAI) y MCP."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones en ABAP con foco en estabilidad operativa para el área de Logística.",
+        "Gestión, validación y despliegue controlado de órdenes de transporte entre entornos (DEV, QAS, PRD), manteniendo disciplina de entrega sin regresiones."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño y construcción de plataformas y portales web interactivos con Spring Boot (Java), priorizando claridad de navegación, fiabilidad y experiencia de usuario.",
+        "Implementación y aseguramiento de servicios web, microservicios y endpoints de APIs REST en Python conectados a las vistas del portal."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de aplicaciones empresariales de escritorio bajo .NET / C# en Visual Studio y optimización de consultas en SQL Server (SSMS).",
+        "Desarrollo y pruebas funcionales de módulos de aplicación móvil en Android con Kotlin en coordinación con el equipo de producto."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo Web y Software: Portales web interactivos, Spring Boot (Java), APIs REST en Python, .NET / C#, Go, Android con Kotlin, ABAP.",
+        "Datos, Calidad y Entornos: SQL Server (SSMS), Google BigQuery, Dataform, Looker (LookML), control de entregas entre DEV / QAS / PRD y pruebas de calidad.",
+        "Productividad e IA Aplicada: Automatización de flujos de desarrollo, arquitecturas RAG, sistemas multi-agente y Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025) y Técnico Superior en DAM — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) | Inglés (Nivel B1 — lectura técnica, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}

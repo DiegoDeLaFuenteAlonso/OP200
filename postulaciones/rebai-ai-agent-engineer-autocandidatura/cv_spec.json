@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "AI & Agent Engineer · Data & Software Developer | Agent Harnesses · Loop Engineering · MCP · Python & Go"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "España (Remoto / Valladolid · Disponibilidad híbrida Madrid)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software e ingeniero de datos e Inteligencia Artificial especializado en el diseño práctico de agentes de IA, frameworks de ejecución controlada (agent harnesses), ingeniería de bucles de razonamiento (loop engineering) e integración estandarizada de herramientas mediante Model Context Protocol (MCP). Experiencia profesional en HORSE Technologies construyendo soluciones agénticas y servicios en Python y Go junto con arquitecturas analíticas en Google BigQuery, Dataform y Looker, respaldada por experiencia previa en sistemas empresariales (SAP ABAP, .NET/C#, SQL Server y Java/Spring Boot). Doble titulación superior en Desarrollo de Aplicaciones (DAW y DAM) y Curso de Especialización en IA y Big Data."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS CLAVE"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Sistemas Agénticos, Agent Harnesses y MCP: Diseño e implementación de sistemas multi-agente, arquitecturas agent harness, control de ciclos de ejecución y razonamiento (loop engineering, equivalente funcional a flujos agénticos con estado), llamadas a funciones (tool calling) y protocolo Model Context Protocol (MCP); integración programática de Claude, Gemini y OpenAI, arquitecturas RAG y vectorización de contexto.",
+        "Ingeniería de Software, APIs y Entornos Empresariales: Desarrollo de herramientas internas, microservicios y APIs RESTful en Python (avanzado) y Go (Golang), además de mantenimiento y construcción sobre stacks corporativos clásicos en SAP ABAP (Logística), .NET / C#, Java (Spring Boot) y Kotlin (Android).",
+        "Plataformas de Datos Cloud, Calidad y BI (GCP): Google BigQuery (SQL avanzado, optimización de consultas, particionado y clustering), modelado declarativo con gestión de dependencias y pruebas de calidad en Dataform (arquitectura equivalente a dbt), pipelines ETL automatizados en Python, Microsoft SQL Server (SSMS) y Looker (LookML).",
+        "Rigor Operativo y Paso a Producción: Validación funcional, gestión estructurada de órdenes de cambio y promoción controlada entre entornos (DEV, QAS, PRD), diseño relacional y modelado NoSQL orientados a sistemas fiables y auditables."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Investigación, diseño e implementación de soluciones con agentes de Inteligencia Artificial, construyendo arquitecturas agent harness, patrones de loop engineering y orquestación controlada de tareas complejas.",
+        "Conexión e integración estandarizada de agentes de IA con sistemas y fuentes de datos internas de la compañía mediante el protocolo Model Context Protocol (MCP) y llamadas a herramientas externas.",
+        "Desarrollo de utilidades y herramientas de software interno en Python y Go, junto con la automatización y monitorización de pipelines ETL de extracción, transformación y carga en Python.",
+        "Modelado, consulta y transformación de grandes volúmenes de datos con Google BigQuery y Dataform (dependencias y validaciones de calidad), además del diseño y publicación de cuadros de mando en Looker."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones en ABAP y soporte técnico en el módulo de Logística de SAP, gestionando la validación y el despliegue controlado de órdenes de transporte entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de servicios backend y endpoints de APIs REST en Python para herramientas de gestión, junto con la construcción de portales y aplicaciones web interactivas en Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Mantenimiento y desarrollo de aplicaciones empresariales de escritorio en .NET / C# (Visual Studio), optimización de procedimientos y consultas avanzadas en SQL Server (SSMS) y pruebas de módulos móviles en Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento de datos a escala.",
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — capacidad técnica de lectura de documentación, repositorios y comunicación escrita)."
+      ]
+    }
+  ]
+}

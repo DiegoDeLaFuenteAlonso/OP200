@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Coding & AI Specialist (Native Spanish – Spain) | Python · Go · Java · REST APIs · SQL · LLM Debugging & MCP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid, Spain (100% Remote — CET/UTC+1)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PROFESSIONAL SUMMARY"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Software developer, data specialist, and AI engineer based in Spain with native Castilian Spanish fluency and hands-on production experience in Python, Go, Java (Spring Boot), C# (.NET), Kotlin, and advanced SQL. At HORSE Technologies, I build AI agent execution frameworks (agent harnesses), deterministic loop engineering patterns, RAG context pipelines, and Model Context Protocol (MCP) integrations across Gemini, Claude, and OpenAI. Experienced in securing RESTful APIs, optimizing cloud data models, isolating reproducible error traces, and writing clear, step-by-step technical explanations in Peninsular Spanish."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "CORE TECHNICAL COMPETENCIES"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "LLM Evaluation, Agentic Reasoning & Failure Analysis: Design of multi-agent workflows, agent harnesses, and reasoning/execution loop engineering; RAG architectures, context vectorization, tool calling, and standardized Model Context Protocol (MCP) integrations with Gemini, Claude, and OpenAI.",
+        "Software Engineering, OOP & APIs: Python (advanced), Go (Golang), Java (Spring Boot), C# (.NET), Kotlin, and ABAP; object-oriented design, microservices architecture, RESTful API design, implementation, and backend endpoint hardening.",
+        "Cloud Data Platforms, Databases & Query Optimization: Google BigQuery (advanced SQL, query optimization, partitioning, clustering), Dataform (declarative data modeling, dependencies, quality assertions), automated Python ETL pipelines, Microsoft SQL Server (SSMS), relational/NoSQL modeling, and Looker (LookML).",
+        "Debugging, Validation & Spanish Technical Writing: Structured testing and release validation across DEV, QAS, and PRD environments; pipeline monitoring, reproducible bug isolation, and metacognitive technical communication in native Spanish (Spain)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PROFESSIONAL EXPERIENCE"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, Spain | July 2026 – Present"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Developed internal software utilities and automated, monitored ETL data pipelines in Python and Go, applying clean modular design and reproducible error handling.",
+        "Built and tested AI agent solutions implementing agent harnesses, loop engineering patterns, and multi-step task orchestration, analyzing model reasoning failures and tool-call edge cases.",
+        "Integrated AI agents with enterprise systems using the Model Context Protocol (MCP), validating structured outputs and reliable tool invocation.",
+        "Modeled, transformed, and verified large-scale datasets in Google BigQuery and Dataform (dependencies and data quality checks) and published analytical dashboards in Looker."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — SAP Technical Consultant"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Spain | February 2026 – June 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Developed custom enterprise extensions in ABAP and supported SAP Logistics workflows, executing strict validation, traceability, and transport order promotion across DEV, QAS, and PRD environments."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Software Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, Spain | June 2024 – October 2024 & June 2023 – September 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Designed, implemented, and secured backend services and RESTful API endpoints in Python, alongside interactive web platforms and portals built with Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Software Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Spain | March 2024 – May 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Maintained and enhanced enterprise desktop applications in .NET / C# (Visual Studio), optimized stored procedures and advanced SQL Server queries (SSMS), and developed and tested Android mobile modules in Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EDUCATION & LANGUAGES"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Specialization Course in Artificial Intelligence & Big Data (2024 – 2025): Predictive modeling, Deep Learning, Big Data architectures, and large-scale data processing.",
+        "Higher Technician in Web Application Development (CFGS DAW, EQF Level 5) — IES San Andrés (2025 – 2026).",
+        "Higher Technician in Multi-Platform Application Development (CFGS DAM, EQF Level 5) — IES San Andrés (2022 – 2024).",
+        "Languages: Spanish (Spain / Castilian — Native) · English (Intermediate B1 — technical reading, documentation, and written engineering communication)."
+      ]
+    }
+  ]
+}

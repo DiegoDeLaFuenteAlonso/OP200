@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Junior AI, Data & Agentic Software Developer | Agentes IA & MCP · Python & Go · Google Cloud · Pipelines ETL & APIs REST"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "España (Valladolid / Disponibilidad Granada – Modelo Híbrido)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software, datos e Inteligencia Artificial especializado en la construcción y operación fiable de sistemas multi-agente, integración estandarizada con Model Context Protocol (MCP), arquitecturas RAG y automatización de pipelines ETL en Google Cloud. Experiencia real en HORSE Technologies, FDS (DXC Technology), Ayuntamiento de Roperuelos del Páramo y Craftelier programando en Python y Go, diseñando microservicios y APIs REST y gestionando promociones controladas entre entornos (DEV, QAS, PRD). Formación en Especialización en IA y Big Data junto con doble titulación superior en DAW y DAM."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS CLAVE"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "IA Generativa, Sistemas Multi-Agente y AgentOps Base: Diseño de sistemas multi-agente, arquitecturas agent harness, control de ciclos de ejecución y razonamiento (loop engineering), tool calling, integración con sistemas corporativos mediante Model Context Protocol (MCP), modelos Gemini, Claude y OpenAI, arquitecturas RAG y vectorización de contexto.",
+        "Cloud, Pipelines de Datos y Monitorización: Automatización y monitorización de flujos ETL en Python; modelado declarativo, dependencias y pruebas de calidad en Dataform; consulta y optimización en Google BigQuery (Google Cloud); cuadros operativos y analíticos en Looker (LookML); Microsoft SQL Server (SSMS) y modelado NoSQL.",
+        "Ingeniería de Software, Microservicios y APIs: Desarrollo en Python (avanzado) y Go (Golang), arquitectura de microservicios, APIs RESTful y servicios backend en Java (Spring Boot), aplicaciones empresariales en .NET / C#, desarrollo móvil Kotlin y extensiones SAP ABAP.",
+        "Promoción entre Entornos y Operativa Técnica: Validación técnica y despliegue estructurado de órdenes entre entornos DEV, QAS y PRD; pruebas funcionales e inglés técnico B1 para lectura de documentación y herramientas."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Investigación y desarrollo de soluciones de agentes de IA implementando arquitecturas agent harness, patrones de loop engineering, RAG, vectorización de contexto y orquestación de tareas multi-agente.",
+        "Conexión e integración programática de agentes con sistemas y fuentes de la compañía mediante Model Context Protocol (MCP) y llamadas a herramientas (tool calling).",
+        "Automatización y monitorización de flujos de datos ETL en Python y desarrollo de utilidades y herramientas de software interno en Python y Go.",
+        "Modelado, consulta y transformación en Google BigQuery y Dataform con pruebas de calidad, junto al diseño y publicación de cuadros de mando en Looker."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de extensiones en ABAP para el módulo de Logística de SAP y gestión, validación y despliegue estructurado de órdenes de transporte entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de microservicios, servicios backend y endpoints de APIs REST en Python junto con aplicaciones y portales web en Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de aplicaciones empresariales en .NET / C# (Visual Studio), optimización de procedimientos en SQL Server (SSMS) y pruebas de módulos móviles Android en Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — capacidad técnica de lectura, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}

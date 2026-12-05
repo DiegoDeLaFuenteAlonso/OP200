@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Junior Software Developer & Analyst (DAM & DAW) | C# (.NET) · APIs REST & Microservicios · SQL Server · Python"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "España (Valladolid / Disponibilidad 100% Presencial Sevilla – San Pablo Norte)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software con doble titulación superior en Desarrollo de Aplicaciones Web (DAW, 2025–2026) y Multiplataforma (DAM, 2022–2024), además de Especialización en Inteligencia Artificial y Big Data. Experiencia profesional en Craftelier, FDS (DXC Technology), HORSE Technologies y Ayuntamiento de Roperuelos del Páramo desarrollando aplicaciones empresariales en .NET / C# (Visual Studio), diseñando Application Programming Interfaces (APIs REST) y microservicios, optimizando bases de datos relacionales con Structured Query Language (SQL) en Microsoft SQL Server (SSMS) y gestionando promociones ordenadas entre entornos (DEV, QAS, PRD)."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Ecosistema Microsoft .NET, APIs y Microservicios: Mantenimiento y desarrollo de aplicaciones empresariales en .NET / C# con Visual Studio, arquitectura de microservicios y Application Programming Interfaces (APIs RESTful) en Python, aplicaciones y portales web en Spring Boot (Java), módulos móviles Android en Kotlin y herramientas internas en Go (Golang).",
+        "Bases de Datos Relacionales y Optimización SQL: Diseño relacional, optimización de consultas avanzadas y creación de procedimientos almacenados con Structured Query Language (SQL) en Microsoft SQL Server y SQL Server Management Studio (SSMS); modelado declarativo, calidad de datos y optimización en Google BigQuery, Dataform, modelado NoSQL y cuadros en Looker (LookML).",
+        "Consultoría Tecnológica y Control entre Entornos: Experiencia en entorno de consultora internacional, parametrización y extensiones SAP ABAP (Logística), validación técnica y despliegue estructurado de órdenes de transporte entre entornos (DEV, QAS, PRD) y automatización de flujos ETL en Python.",
+        "Innovación e Inteligencia Artificial Empresarial: Integración de modelos OpenAI, Claude y Gemini, arquitecturas RAG, sistemas multi-agente (agent harnesses, loop engineering) y conectores mediante Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA LABORAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Automatización y monitorización de flujos ETL en Python y desarrollo de utilidades y herramientas de software interno en Python y Go.",
+        "Modelado, consulta y transformación en Google BigQuery y Dataform con pruebas de calidad, junto al diseño de cuadros de mando en Looker (LookML).",
+        "Investigación y desarrollo de soluciones de agentes de IA (agent harnesses, loop engineering) conectados mediante Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones en ABAP para el módulo de Logística, realizando validación técnica y despliegue estructurado de órdenes de transporte entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de microservicios, servicios backend y Application Programming Interfaces (APIs REST) en Python junto con portales y aplicaciones web en Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Mantenimiento y desarrollo de aplicaciones empresariales en .NET / C# (Visual Studio), optimización de consultas avanzadas y procedimientos en Microsoft SQL Server (SSMS) y pruebas de módulos móviles en Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EDUCACIÓN E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — lectura técnica, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}

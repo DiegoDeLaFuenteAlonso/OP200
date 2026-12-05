@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Python Backend & Data Software Developer (DAM & DAW) | Python · APIs REST & Microservicios · SQL · Google Cloud"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "España (Valladolid / Disponibilidad Presencial Albalat dels Sorells – Valencia)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software especializado en Python, diseño de APIs RESTful, arquitectura de microservicios, bases de datos relacionales y flujos de datos en Google Cloud, con doble titulación superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y Web (DAW) más Especialización en Inteligencia Artificial y Big Data. Experiencia profesional en HORSE Technologies, Ayuntamiento de Roperuelos del Páramo, FDS (DXC Technology) y Craftelier construyendo servicios en Python y Go, aplicaciones con Spring Boot (Java), optimización SQL en SQL Server y BigQuery, soporte a procesos de Logística SAP y despliegues validados entre entornos (DEV, QAS, PRD)."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo Backend en Python, APIs y Arquitectura: Programación avanzada en Python y Go (Golang), diseño, implementación y aseguramiento de servicios backend, arquitectura de microservicios y APIs RESTful; desarrollo web y empresarial en Spring Boot (Java), .NET / C# y Kotlin.",
+        "Bases de Datos Relacionales, SQL Avanzado y Cloud: Diseño relacional, optimización de consultas avanzadas y creación de procedimientos almacenados en Microsoft SQL Server (SSMS); SQL avanzado (particionado, clustering y optimización) en Google BigQuery; modelado declarativo con dependencias y pruebas de calidad en Dataform; modelado NoSQL y cuadros operativos en Looker (LookML).",
+        "Calidad, Procesos Logísticos y Entornos Productivos: Aseguramiento funcional de endpoints y módulos móviles, automatización y monitorización de pipelines ETL en Python, desarrollos ABAP para Logística SAP y gestión estructurada de órdenes entre entornos corporativos (DEV, QAS, PRD).",
+        "Inteligencia Artificial Aplicada a Ingeniería: Desarrollo de sistemas multi-agente, arquitecturas agent harness, loop engineering, arquitecturas RAG e integración con sistemas de la compañía mediante Model Context Protocol (MCP) con modelos Gemini, Claude y OpenAI."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA LABORAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de utilidades y herramientas de software interno en Python y Go, además de automatización y monitorización de flujos de datos ETL en Python.",
+        "Modelado, consulta y transformación a gran escala en Google BigQuery y Dataform con pruebas de calidad, junto al diseño de cuadros de mando en Looker (LookML).",
+        "Investigación y desarrollo de soluciones de agentes de IA (agent harnesses, loop engineering) integrados con sistemas internos mediante Model Context Protocol (MCP)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida en ABAP y soporte técnico en el módulo de Logística SAP, realizando validación técnica y despliegue estructurado entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de servicios web backend, microservicios y endpoints de APIs REST en Python junto con aplicaciones y portales web en Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Optimización de consultas avanzadas y procedimientos en Microsoft SQL Server (SSMS), mantenimiento de aplicaciones empresariales en .NET / C# y pruebas en Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EDUCACIÓN E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — lectura técnica, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Junior Tech Developer (Full-Stack, Datos & IA) | Python · APIs REST · Web · SQL & ETL · Agentes LLM & MCP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "España (Valladolid / Disponibilidad Lugo – Vilalba, Híbrido o Presencial)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software y especialista en datos e Inteligencia Artificial con experiencia real construyendo aplicaciones backend, APIs REST, flujos de automatización ETL y soluciones con modelos de lenguaje (LLMs). Trayectoria profesional en entorno industrial (HORSE Technologies), consultoría ERP SAP (FDS / DXC Technology), sector público y ecommerce desarrollando utilidades en Python y Go, portales web en Spring Boot, aplicaciones en .NET / C#, consultas SQL avanzadas y sistemas agénticos con RAG y Model Context Protocol (MCP). Especialización en IA y Big Data junto con doble titulación superior en DAW y DAM."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS CLAVE"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de Software, Web y APIs: Programación avanzada en Python y Go (Golang), desarrollo web y backend con Java (Spring Boot) y C# (.NET), diseño e implementación de APIs RESTful, desarrollo móvil en Android (Kotlin) e integraciones sobre ERP SAP (módulo de Logística y ABAP).",
+        "Datos, Bases de Datos Relacionales y Automatización ETL: Pipelines automatizados de extracción, transformación y carga (ETL) en Python; SQL avanzado, diseño relacional y optimización de consultas en Microsoft SQL Server (SSMS) y Google BigQuery; modelado declarativo y calidad del dato en Dataform; visualización en Looker (LookML) y modelado NoSQL.",
+        "IA Aplicada, Desarrollo Asistido y Agentes LLM: Integración práctica de modelos Gemini, Claude y OpenAI, arquitecturas RAG y vectorización de contexto, sistemas multi-agente, agent harnesses, loop engineering, tool calling y conectores Model Context Protocol (MCP).",
+        "Entornos Industriales y Ciclo de Entrega: Automatización de procesos operativos, traducción de necesidades funcionales en herramientas sencillas y mantenibles, y validación y despliegue controlado entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Automatización y monitorización de flujos de datos ETL mediante scripts y servicios en Python, junto al desarrollo de utilidades y herramientas de software interno en Python y Go.",
+        "Modelado, consulta y transformación de grandes volúmenes de datos con Google BigQuery y Dataform, y diseño de cuadros de mando operativos y analíticos en Looker.",
+        "Investigación y desarrollo de soluciones basadas en agentes de IA, implementando agent harnesses, patrones de loop engineering y conectores Model Context Protocol (MCP) sobre sistemas de la compañía."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida en ABAP y soporte técnico vinculado al módulo de Logística de SAP, gestionando validación y despliegue de órdenes de transporte entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Construcción de plataformas y portales web interactivos con Spring Boot (Java), junto al diseño, implementación y aseguramiento de servicios backend y endpoints de APIs REST en Python."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Mantenimiento y desarrollo de aplicaciones empresariales en .NET / C# (Visual Studio), optimización de consultas avanzadas y procedimientos en SQL Server (SSMS) y pruebas móviles en Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — capacidad técnica de lectura, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}

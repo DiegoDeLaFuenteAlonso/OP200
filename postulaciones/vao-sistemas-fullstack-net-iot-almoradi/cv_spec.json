@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Desarrollador de Software Full-Stack & Backend (DAM & DAW) | C# (.NET) · SQL Server · APIs REST · Python · Agentes IA"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "España (Valladolid / Disponibilidad Presencial Almoradí – Alicante)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de software con doble titulación superior en Desarrollo de Aplicaciones Multiplataforma (DAM) y Web (DAW), más Especialización en Inteligencia Artificial y Big Data. Experiencia profesional demostrable en Craftelier, HORSE Technologies, FDS (DXC Technology) y Ayuntamiento de Roperuelos del Páramo desarrollando y manteniendo aplicaciones empresariales en .NET / C# (Visual Studio), optimizando bases de datos Microsoft SQL Server (SSMS), diseñando microservicios y APIs RESTful, construyendo módulos móviles en Kotlin e integrando agentes de IA mediante MCP."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS CLAVE"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo .NET, Backend y Servicios: Mantenimiento y evolución de aplicaciones empresariales en .NET / C# (Visual Studio), diseño e implementación de microservicios y APIs RESTful en Python, aplicaciones y portales web en Spring Boot (Java) y herramientas de software interno en Python y Go (Golang).",
+        "Bases de Datos Relacionales, SQL Server y NoSQL: Diseño relacional, optimización de consultas avanzadas y procedimientos almacenados en Microsoft SQL Server (SSMS); modelado NoSQL; modelado declarativo, calidad de datos y consulta a escala en Google BigQuery, Dataform y Looker (LookML).",
+        "Aplicaciones Multiplataforma, Web y Entornos Corporativos: Doble titulación oficial DAM y DAW; desarrollo y pruebas de módulos móviles en Android con Kotlin; automatización y monitorización de flujos ETL en Python; desarrollos SAP ABAP y despliegue ordenado entre entornos (DEV, QAS, PRD).",
+        "Agentes de Desarrollo e Inteligencia Artificial Aplicada: Investigación y desarrollo de sistemas multi-agente, arquitecturas agent harness, loop engineering, arquitecturas RAG e integración con sistemas corporativos mediante Model Context Protocol (MCP) con modelos Gemini, Claude y OpenAI."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de utilidades y herramientas de software interno en Python y Go, junto a la automatización y monitorización de flujos ETL en Python.",
+        "Investigación y desarrollo de agentes de IA (agent harnesses, loop engineering) conectados con sistemas corporativos mediante Model Context Protocol (MCP).",
+        "Modelado, consulta y cuadros de mando operativos en Google BigQuery, Dataform y Looker (LookML)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones en ABAP para el módulo de Logística, gestionando la validación y despliegue de órdenes de transporte entre entornos (DEV, QAS, PRD)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de microservicios, servicios backend y endpoints de APIs REST en Python junto con aplicaciones y portales web en Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Mantenimiento y desarrollo de aplicaciones empresariales en .NET / C# (Visual Studio), optimización de consultas avanzadas y procedimientos en Microsoft SQL Server (SSMS) y desarrollo/pruebas de módulos móviles Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) — IES San Andrés (2022 – 2024).",
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025): Modelos predictivos, Deep Learning, arquitecturas Big Data y procesamiento a escala.",
+        "Idiomas: Español (Nativo) · Inglés (Nivel B1 — lectura técnica, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}

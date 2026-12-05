@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Software, Data & AI Engineer | Python · Go · Java · C# · SQL · Agentic Workflows & Code Verification"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid, Spain (100% Remote — CET/UTC+1)  |  (+34) 626 68 71 79  |  diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PROFESSIONAL SUMMARY"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Software, data, and AI developer with hands-on production experience in Python, Go (Golang), Java (Spring Boot), C# (.NET), Kotlin, and advanced SQL. Currently at HORSE Technologies, I engineer AI agent execution harnesses, loop engineering workflows, RAG pipelines, and Model Context Protocol (MCP) integrations across Gemini, Claude, and OpenAI, alongside automated Python ETL services, Go utilities, and declarative BigQuery/Dataform models with quality checks. Experienced in securing RESTful APIs, diagnosing edge-case failures, and documenting clear technical reasoning in written English."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "CORE TECHNICAL COMPETENCIES"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Agentic Coding Workflows & Model Evaluation: Multi-agent orchestration, agent harness design, reasoning loop engineering, RAG architectures, context vectorization, tool calling, and standardized Model Context Protocol (MCP) integrations with Gemini, Claude, and OpenAI.",
+        "Production Software Engineering & APIs: Python (advanced), Go (Golang), Java (Spring Boot), C# (.NET), Kotlin, and SAP ABAP; object-oriented design, microservices architecture, and RESTful API design, implementation, and endpoint security hardening.",
+        "SQL, Data Modeling & Quality Verification: Google BigQuery (advanced SQL, query optimization, partitioning, clustering), Dataform (declarative SQL modeling, dependencies, automated quality checks), Python ETL pipelines, Microsoft SQL Server (SSMS), relational/NoSQL modeling, and Looker (LookML).",
+        "Code Review Discipline, Release Validation & Technical Writing: Controlled promotion and validation across DEV, QAS, and PRD environments; pipeline monitoring, root-cause failure analysis, and structured technical explanations in written English (B1) and native Spanish."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PROFESSIONAL EXPERIENCE"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, Spain | July 2026 – Present"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Build internal software utilities and automated, monitored ETL data pipelines in Python and Go, enforcing reliable error handling and reproducible execution.",
+        "Develop and evaluate AI agent solutions implementing agent harnesses, loop engineering patterns, and multi-step orchestration, auditing model reasoning failures and tool-call edge cases.",
+        "Integrate AI agents with company systems through the Model Context Protocol (MCP), verifying structured tool invocations and output correctness.",
+        "Model, transform, and validate large-scale datasets in Google BigQuery and Dataform (dependency graphs and data quality tests) and deliver analytical dashboards in Looker."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — SAP Technical Consultant"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Spain | February 2026 – June 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Built custom enterprise solutions and extensions in ABAP and supported SAP Logistics processes, managing strict validation and transport order promotion across DEV, QAS, and PRD landscapes."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Software Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, Spain | June 2024 – October 2024 & June 2023 – September 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Designed, implemented, and secured backend services and RESTful API endpoints in Python, and built interactive web portals and applications using Spring Boot (Java)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Software Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Spain | March 2024 – May 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Maintained and extended enterprise desktop applications in .NET / C# (Visual Studio), optimized stored procedures and advanced SQL Server queries (SSMS), and developed and tested Android mobile modules in Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EDUCATION & LANGUAGES"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Specialization Course in Artificial Intelligence & Big Data (2024 – 2025): Predictive modeling, Deep Learning, Big Data architectures, and large-scale data processing.",
+        "Higher Technician in Web Application Development (CFGS DAW, EQF Level 5) — IES San Andrés (2025 – 2026).",
+        "Higher Technician in Multi-Platform Application Development (CFGS DAM, EQF Level 5) — IES San Andrés (2022 – 2024).",
+        "Languages: Spanish (Spain / Castilian — Native) · English (Intermediate B1 — technical reading, documentation, and written engineering communication)."
+      ]
+    }
+  ]
+}

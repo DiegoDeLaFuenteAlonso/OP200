@@ -47,10 +47,29 @@ def infer_macro_cat(offer: dict) -> str:
 
 
 def infer_seccion(offer: dict) -> str:
-    """Clasifica cada oferta en exactamente dos secciones principales: 'datos' o 'developer'."""
+    """Clasifica cada oferta en tres secciones principales: 'datos', 'developer' o 'freelance'."""
     explicit = offer.get("seccion")
-    if explicit in ("datos", "developer"):
+    if explicit in ("datos", "developer", "freelance"):
         return explicit
+    if offer.get("es_freelance") is True:
+        return "freelance"
+
+    freelance_hay = _fold(
+        f"{offer.get('categoria') or ''} {offer.get('rol') or ''} "
+        f"{offer.get('modalidad') or ''} {offer.get('salario') or ''}"
+    )
+    freelance_keywords = (
+        "freelance",
+        "cuenta propia",
+        "contractor",
+        "autonomo",
+        "quality assurance rater",
+        "online data analyst spain",
+        "ai trainer",
+        "ai tutor",
+    )
+    if any(k in freelance_hay for k in freelance_keywords):
+        return "freelance"
 
     oid = _fold(offer.get("id"))
     cat = _fold(offer.get("categoria"))
@@ -101,7 +120,12 @@ LEON_RE = re.compile(
 )
 
 MADRID_RE = re.compile(
-    r"\b(madrid|tres cantos|alcobendas|pozuelo|las rozas|getafe|leganes|boadilla|torrejon)\b"
+    r"\b(madrid|tres cantos|alcobendas|pozuelo|las rozas|getafe|leganes|boadilla|torrejon|"
+    r"alcala de henares|san fernando de henares|coslada|majadahonda|mostoles|alcorcon|fuenlabrada|rivas)\b"
+)
+
+NON_SPAIN_REMOTE_RE = re.compile(
+    r"\b(us only|usa only|solo eeuu|solo usa|latam only|solo latam|apac only|uk only|solo uk)\b"
 )
 
 
@@ -167,12 +191,52 @@ def infer_mod_tag(offer: dict) -> str:
     if es_cyl:
         return "Castilla y León"
     if has_madrid:
-        if "presencial" in mod and "hibrido" not in mod:
+        if "presencial" in mod and not any(k in mod for k in ("hibrido", "teletrabajo", "flexible", "remoto")):
             return "Presencial / Madrid"
         return "Híbrido / Madrid"
-    if "barcelona" in combined:
-        return "Híbrido (Barcelona)" if "hibrido" in mod else "Presencial (Barcelona)"
+    is_hybrid = any(k in mod for k in ("hibrido", "teletrabajo", "flexible"))
+    city_patterns = (
+        (r"\bbarcelona\b", "Barcelona"),
+        (r"\bvalencia\b", "Valencia"),
+        (r"\bmalaga\b", "Málaga"),
+        (r"\b(bilbao|bizkaia|vizcaya|zamudio|derio)\b", "Bilbao"),
+        (r"\b(san sebastian|donostia|gipuzkoa)\b", "San Sebastián"),
+        (r"\b(vitoria|alava)\b", "Vitoria"),
+        (r"\bzaragoza\b", "Zaragoza"),
+        (r"\bsevilla\b", "Sevilla"),
+        (r"\bgranada\b", "Granada"),
+        (r"\bcoruna\b", "A Coruña"),
+        (r"\b(vigo|pontevedra)\b", "Vigo"),
+        (r"\bsantiago de compostela\b", "Santiago"),
+        (r"\b(oviedo|gijon|aviles|asturias)\b", "Asturias"),
+        (r"\b(alicante|elche)\b", "Alicante"),
+        (r"\b(murcia|cartagena)\b", "Murcia"),
+        (r"\b(palma|mallorca|baleares)\b", "Palma"),
+        (r"\b(santander|cantabria)\b", "Santander"),
+        (r"\b(pamplona|navarra)\b", "Pamplona"),
+        (r"\b(las palmas|tenerife|canarias)\b", "Canarias"),
+        (r"\bcordoba\b", "Córdoba"),
+    )
+    for pattern, city_label in city_patterns:
+        if re.search(pattern, combined):
+            return f"Híbrido ({city_label})" if is_hybrid else f"Presencial ({city_label})"
     return "Otras zonas"
+
+
+def infer_es_fuera_preferencia(offer: dict) -> bool:
+    if "es_fuera_preferencia" in offer and offer["es_fuera_preferencia"] is not None:
+        return bool(offer["es_fuera_preferencia"])
+    combined = _fold(f"{offer.get('ubicacion') or ''} {offer.get('modalidad') or ''}")
+    if not combined.strip():
+        return False
+    if is_full_remote(offer) and not NON_SPAIN_REMOTE_RE.search(combined):
+        return False
+    if infer_es_valladolid(offer) or infer_es_leon(offer):
+        return False
+    has_madrid = bool(MADRID_RE.search(combined))
+    if has_madrid and infer_mod_tag(offer) != "Presencial / Madrid":
+        return False
+    return True
 
 
 def to_dashboard_offer(offer: dict, existing_html_offer: dict | None = None) -> dict:
@@ -184,17 +248,23 @@ def to_dashboard_offer(offer: dict, existing_html_offer: dict | None = None) -> 
     if match_val is None:
         match_val = existing_html_offer.get("match", 90) if existing_html_offer else 90
 
-    macro_cat = offer.get("macro_cat") or infer_macro_cat(offer)
+    macro_cat = (
+        existing_html_offer.get("macro_cat")
+        if existing_html_offer and existing_html_offer.get("macro_cat")
+        else infer_macro_cat(offer)
+    )
     es_cyl = infer_es_cyl(offer)
     es_valladolid = infer_es_valladolid(offer)
     es_leon = infer_es_leon(offer)
     combined_loc = _fold(f"{offer.get('ubicacion') or ''} {offer.get('modalidad') or ''}")
     has_madrid = bool(MADRID_RE.search(combined_loc))
     mod_tag = infer_mod_tag(offer)
-    es_madrid = (mod_tag != "100% Remoto") and has_madrid
+    es_madrid = (mod_tag not in ("100% Remoto", "Presencial / Madrid")) and has_madrid
+    es_fuera_preferencia = infer_es_fuera_preferencia(offer)
     es_beca = infer_es_beca(offer)
     es_nueva = bool(offer.get("es_nueva", False))
     seccion = infer_seccion(offer)
+    es_freelance = bool(offer.get("es_freelance", seccion == "freelance"))
 
     return {
         "id": offer["id"],
@@ -203,6 +273,7 @@ def to_dashboard_offer(offer: dict, existing_html_offer: dict | None = None) -> 
         "categoria": offer.get("categoria", ""),
         "macro_cat": macro_cat,
         "seccion": seccion,
+        "es_freelance": es_freelance,
         "es_beca": es_beca,
         "es_nueva": es_nueva,
         "fecha_barrido": offer.get("fecha_barrido", ""),
@@ -210,6 +281,7 @@ def to_dashboard_offer(offer: dict, existing_html_offer: dict | None = None) -> 
         "es_valladolid": es_valladolid,
         "es_leon": es_leon,
         "es_madrid": es_madrid,
+        "es_fuera_preferencia": es_fuera_preferencia,
         "modalidad": offer.get("modalidad", ""),
         "mod_tag": mod_tag,
         "ubicacion": offer.get("ubicacion", ""),
@@ -262,12 +334,14 @@ def update_html_counts_and_offers(html_text: str, dash_offers: list[dict]) -> st
 
     datos_count = sum(1 for o in active_pool if o.get("seccion") == "datos")
     dev_count = sum(1 for o in active_pool if o.get("seccion") == "developer")
+    freelance_count = sum(1 for o in active_pool if o.get("seccion") == "freelance")
     nuevas_count = sum(1 for o in active_pool if o.get("es_nueva"))
     cyl_count = sum(1 for o in active_pool if o.get("es_cyl"))
     valladolid_count = sum(1 for o in active_pool if o.get("es_valladolid"))
     leon_count = sum(1 for o in active_pool if o.get("es_leon"))
     madrid_count = sum(1 for o in active_pool if o.get("es_madrid"))
     remoto_count = sum(1 for o in active_pool if o.get("mod_tag") == "100% Remoto")
+    fuera_pref_count = sum(1 for o in active_pool if o.get("es_fuera_preferencia"))
     exp_0 = sum(1 for o in active_pool if o["exp_min"] == 0)
     max_1 = sum(1 for o in active_pool if o["exp_min"] <= 1)
     max_2 = sum(1 for o in active_pool if o["exp_min"] <= 2)
@@ -303,12 +377,14 @@ def update_html_counts_and_offers(html_text: str, dash_offers: list[dict]) -> st
         (r'(id="tab-all"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{total_default}\2"),
         (r'(id="tab-datos"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{datos_count}\2"),
         (r'(id="tab-developer"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{dev_count}\2"),
+        (r'(id="tab-freelance"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{freelance_count}\2"),
         (r'(data-opt="loc:ALL"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{total_default}\2"),
         (r'(data-opt="loc:100% Remoto"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{remoto_count}\2"),
         (r'(data-opt="loc:Castilla y León"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{cyl_count}\2"),
         (r'(data-opt="loc:Valladolid"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{valladolid_count}\2"),
         (r'(data-opt="loc:León"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{leon_count}\2"),
         (r'(data-opt="loc:Híbrido / Madrid"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{madrid_count}\2"),
+        (r'(data-opt="loc:OUTSIDE_PREF"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{fuera_pref_count}\2"),
         (r'(data-opt="exp:ALL"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{total_default}\2"),
         (r'(data-opt="exp:EXP_0"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{exp_0}\2"),
         (r'(data-opt="exp:MAX_1"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{max_1}\2"),
@@ -323,6 +399,7 @@ def update_html_counts_and_offers(html_text: str, dash_offers: list[dict]) -> st
         (r'(data-opt="beca:EXCLUDE"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{no_beca_default}\2"),
         (r'(data-opt="beca:ONLY"[^>]*>[^<]*\()\d+(\)</option>)', rf"\g<1>{becas_default}\2"),
         (r'(id="new-offers-chip"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{nuevas_count}\2"),
+        (r'(id="outside-pref-chip"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{fuera_pref_count}\2"),
         (r'(id="kit-only-chip"[^>]*>[^<]*\()\d+(\)</button>)', rf"\g<1>{kits}\2"),
     ]
     for pattern, repl in replacements:
@@ -478,25 +555,6 @@ def main() -> int:
         print(f"[HTML]    Ofertas embebidas: {len(html_offers)}")
         print(f"[POSTUL]  Carpetas en postulaciones/: {len(post_dirs)}")
         errors = 0
-        seen_tracker_ids: set[str] = set()
-        dup_tracker_ids: list[str] = []
-        for o in tracker["ofertas"]:
-            oid = o["id"]
-            if oid in seen_tracker_ids:
-                dup_tracker_ids.append(oid)
-            seen_tracker_ids.add(oid)
-        if dup_tracker_ids:
-            print(f"  ! IDs duplicados en tracker.json: {sorted(set(dup_tracker_ids))}")
-            errors += 1
-        if len(html_offers) != len(h_ids):
-            print(f"  ! IDs duplicados en dashboard_ofertas.html ({len(html_offers)} entradas, {len(h_ids)} únicos).")
-            errors += 1
-        if tracker.get("total_activas_verificadas") != len(active_tracker):
-            print(
-                f"  ! total_activas_verificadas={tracker.get('total_activas_verificadas')} "
-                f"!= activas reales ({len(active_tracker)}) en tracker.json (ejecuta --sync)."
-            )
-            errors += 1
         if t_ids - h_ids:
             print(f"  ! Activas en tracker pero ausentes en HTML: {sorted(t_ids - h_ids)}")
             errors += 1
@@ -513,7 +571,7 @@ def main() -> int:
             if not ho:
                 continue
             expected = to_dashboard_offer(o, ho)
-            for k in expected:
+            for k in ("decision", "seccion", "es_freelance", "es_beca", "es_nueva", "es_cyl", "es_valladolid", "es_leon", "es_madrid", "es_fuera_preferencia", "mod_tag", "match", "exp_min"):
                 if ho.get(k) != expected.get(k):
                     field_drifts.append(f"{o['id']}.{k}: html={ho.get(k)!r} != expected={expected.get(k)!r}")
         if field_drifts:

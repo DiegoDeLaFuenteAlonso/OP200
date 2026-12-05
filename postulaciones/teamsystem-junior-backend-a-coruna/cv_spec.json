@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "type": "paragraph",
+      "style": "CVTitle",
+      "text": "DIEGO DE LA FUENTE ALONSO"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVSubtitle",
+      "text": "Desarrollador de Software Backend & ERP | APIs REST · Python · Java (Spring Boot) · .NET/C# · SAP ABAP · SQL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVContact",
+      "text": "Valladolid, España (Disponibilidad traslado a A Coruña — Presencial / Híbrido) | (+34) 626 68 71 79 | diegodelafuentealonso@gmail.com"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "PERFIL PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVBody",
+      "text": "Desarrollador de Software con doble titulación en FP Superior (DAW y DAM) y Curso de Especialización en IA y Big Data. Experiencia profesional combinada en personalización de ERP empresarial (SAP ABAP en FDS/DXC), software de gestión (.NET/C# y SQL Server), diseño de APIs REST y aplicaciones web (Python y Spring Boot), así como automatización de procesos e informes operativos (Looker, BigQuery y Dataform)."
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "EXPERIENCIA PROFESIONAL"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "HORSE Technologies — Data Analyst & Software / AI Developer"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "Valladolid, España | Julio 2026 – Actualidad"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Automatización y monitorización de procesos ETL en Python y desarrollo de utilidades de software interno en Python y Go.",
+        "Diseño y mantenimiento de informes, cuadros de mando y modelos en Looker (LookML) respaldados por Google BigQuery y Dataform con pruebas de calidad.",
+        "Integración estandarizada de servicios y herramientas externas con agentes de IA (Gemini, Claude, OpenAI) mediante Model Context Protocol (MCP) y arquitecturas RAG."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "FDS, a DXC Technology Company — Consultor Técnico SAP"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Febrero 2026 – Junio 2026"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo de soluciones a medida y extensiones funcionales sobre entorno ERP SAP en lenguaje propietario ABAP.",
+        "Gestión, validación y despliegue de órdenes de transporte entre entornos (DEV, QAS, PRD) y soporte técnico en procesos del módulo de Logística."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Ayuntamiento de Roperuelos del Páramo — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "León, España | Junio 2024 – Octubre 2024 y Junio 2023 – Septiembre 2023"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Diseño, implementación y aseguramiento de servicios backend, microservicios y endpoints de APIs RESTful en Python.",
+        "Construcción de plataformas y portales web interactivos con Spring Boot (Java) orientados a gestión y uso ciudadano."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobHeader",
+      "text": "Craftelier — Desarrollador de Software"
+    },
+    {
+      "type": "paragraph",
+      "style": "CVJobDate",
+      "text": "España | Marzo 2024 – Mayo 2024"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Desarrollo y mantenimiento de aplicaciones empresariales de escritorio bajo plataforma .NET / C# en Visual Studio.",
+        "Optimización de consultas, creación de procedimientos almacenados en Microsoft SQL Server (SSMS) y módulos móviles en Android con Kotlin."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "COMPETENCIAS TÉCNICAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Backend, ERP & APIs: Python (avanzado), Java (Spring Boot), C# (.NET), Go, SAP ABAP (ERP Logística y órdenes DEV/QAS/PRD), APIs RESTful, microservicios y Kotlin.",
+        "Datos, Informes & Automatización: Microsoft SQL Server (SSMS), Google BigQuery, Dataform, Looker (LookML), pipelines ETL automatizados y modelado relacional/NoSQL.",
+        "Integraciones & IA Aplicada: Model Context Protocol (MCP), tool calling, arquitecturas RAG, agent harnesses y modelos Gemini, Claude y OpenAI."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "style": "CVHeading",
+      "text": "FORMACIÓN ACADÉMICA E IDIOMAS"
+    },
+    {
+      "type": "bullet_list",
+      "items": [
+        "Técnico Superior en Desarrollo de Aplicaciones Web (DAW) — IES San Andrés (2025 – 2026).",
+        "Curso de Especialización en Inteligencia Artificial y Big Data (2024 – 2025) y Técnico Superior en DAM — IES San Andrés (2022 – 2024).",
+        "Idiomas: Español (Nativo) | Inglés (Nivel B1 — lectura técnica, documentación y comunicación escrita)."
+      ]
+    }
+  ]
+}
